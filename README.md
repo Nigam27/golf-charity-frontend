@@ -53,12 +53,8 @@ All endpoints are consumed from `/api/*` and connect to your Express backend:
 - `GET /api/winners/my` — `POST /api/winners/my/:id/proof`
 - Admin: `GET /api/analytics/overview`, draw/charity/winner management
 
-## Deploy to Vercel
-
-1. Push to GitHub
-2. Connect to Vercel
-3. Set `VITE_API_URL` environment variable to your backend URL
-4. Deploy
+## Deployed Link
+- [Click Here](https://golf-charity-frontend-coral.vercel.app/)
 
 ## Design
 
